@@ -5,7 +5,7 @@ Requires at least: 6.0
 Tested up to: 7.1
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,10 @@ Yes. You can configure whether the floating launcher and drawer appear across al
 3. Admin settings panel for customizing colors, layout, and rewards.
 
 == Changelog ==
+
+= 1.0.1 =
+* Enhanced Settings API sanitization callback with strict boolean, numeric boundary, and allowlist validation.
+* Preserved active tab context during settings updates.
 
 = 1.0.0 =
 * Initial release of RS Cart Drawer for WooCommerce.

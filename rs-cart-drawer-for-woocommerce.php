@@ -3,7 +3,7 @@
  * Plugin Name: RS Cart Drawer for WooCommerce
  * Plugin URI:  https://wordpress.org/plugins/rs-cart-drawer-for-woocommerce/
  * Description: Interactive slide-in cart drawer for WooCommerce featuring a free shipping progress bar, multi-tier cart rewards, add-on perks, and in-cart product upsells.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      The RS Software
  * Author URI:  https://therssoftware.com/
  * Text Domain: rs-cart-drawer-for-woocommerce
@@ -21,7 +21,7 @@ if (!defined('ABSPATH')) {
 }
 
 // Define Constants
-define('BOOSTCART_VERSION', '1.0.0');
+define('BOOSTCART_VERSION', '1.0.1');
 define('BOOSTCART_FILE', __FILE__);
 define('BOOSTCART_PATH', plugin_dir_path(__FILE__));
 define('BOOSTCART_URL', plugin_dir_url(__FILE__));
