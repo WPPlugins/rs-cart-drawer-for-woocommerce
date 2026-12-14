@@ -2,10 +2,10 @@
 Contributors: therssoftware
 Tags: woocommerce, slide cart, cart drawer, shipping bar, floating cart
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -60,6 +60,10 @@ Yes. You can configure whether the floating launcher and drawer appear across al
 3. Admin settings panel for customizing colors, layout, and rewards.
 
 == Changelog ==
+
+= 1.0.2 =
+* Fixed Upgrade to Pro URL to point to live storefront (`wp.therssoftware.com/plugins/boostcart/`).
+* Verified compatibility with WordPress 7.2.
 
 = 1.0.1 =
 * Enhanced Settings API sanitization callback with strict boolean, numeric boundary, and allowlist validation.
